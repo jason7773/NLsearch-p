@@ -186,7 +186,7 @@ Things to get right:
 You need [Rust](https://rustup.rs), [Node.js](https://nodejs.org) and [pnpm](https://pnpm.io).
 
 ```sh
-git clone https://github.com/jason7773/NLsearch
+git clone https://github.com/jason7773/NLsearch-p
 cd NLsearch
 pnpm install
 pnpm tauri dev

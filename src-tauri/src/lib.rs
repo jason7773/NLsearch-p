@@ -25,7 +25,7 @@ use nlsearch_core::search::{self, Filters, Hit};
 
 use engine::Engine;
 
-const RELEASES: &str = "https://github.com/jason7773/NLsearch/releases/latest";
+const RELEASES: &str = "https://github.com/jason7773/NLsearch-p/releases/latest";
 const HOTKEY: &str = "ctrl+shift+space";
 /// Passed when Windows starts NLsearch at sign-in, so it opens in the tray only.
 const HIDDEN_ARG: &str = "--hidden";
